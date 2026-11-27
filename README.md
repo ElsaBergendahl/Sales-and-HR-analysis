@@ -6,7 +6,19 @@
 
 ## Project overview
 
-My first Power BI project, focusing on sales performance and HR analysis.
+This was my first Power BI project as a Business Intelligence student at Nackademin. The main objective was to become familiar with Power BI and develop foundational skills in data transformation, data modelling, DAX and data visualisation.
+
+**Grade achieved:** VG (Pass with Distinction)
+
+To apply these skills in practice, I developed two interactive reports based on the business requirements of Himalaya Kött & Video.
+
+### Sales Analysis
+
+Monitoring sales performance, profitability and revenue trends across departments, product groups and individual products.
+
+### HR Analysis
+
+Exploring workforce demographics, employment types, working hours, salary costs and the relationship between length of employment and annual salary.
 
 ## The final result
 
