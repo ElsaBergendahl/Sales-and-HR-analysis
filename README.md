@@ -10,6 +10,14 @@ My first Power BI project, focusing on sales performance and HR analysis.
 
 ## The final result
 
+### Sales dashboard | 2016
+
+![Sales dashboard](images/sales-dashboard.png)
+
+### HR dashboard | 2024
+
+![HR dashboard](images/hr-dashboard.png)
+
 ## My approach
 
 ## Key insights
